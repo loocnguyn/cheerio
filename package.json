@@ -143,7 +143,7 @@
     "tinybench": "^6.2.5",
     "tshy": "^4.3.0",
     "tsx": "^4.23.16",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.0.3"
   },
